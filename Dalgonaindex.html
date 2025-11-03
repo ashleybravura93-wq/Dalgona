@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dalgona Coffee — Cozy Steps</title>
+  <style>
+    body { margin:0; font-family:sans-serif; background:#0a0a0a; color:#fff; line-height:1.5; }
+    h1, h2 { color:#c58a3e; font-family:"Playfair Display", serif; }
+    .container { padding:1rem; max-width:700px; margin:auto; }
+    .photo-wrapper { position:relative; margin:1rem 0; cursor:pointer; }
+    .photo-overlay { position:absolute; inset:0; background:rgba(255,255,255,0.1); border-radius:10px; transition:opacity 0.3s ease; }
+    .photo-wrapper.tapped .photo-overlay { opacity:0; }
+    img { width:100%; border-radius:10px; box-shadow:0 8px 20px rgba(0,0,0,0.5); }
+    .step { margin-bottom:2rem; }
+    footer { text-align:center; color:#a0a0a0; margin:2rem 0; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Dalgona Coffee — Whipped Perfection</h1>
+    <p>Sweet, frothy, and internet-famous. Make your own Dalgona coffee — iced or hot!</p>
+
+    <div class="step">
+      <h2>Ingredients</h2>
+      <div class="photo-wrapper">
+        <img src="https://images.unsplash.com/photo-1608889170374-3f60a63b0f39?q=80&w=700&auto=format&fit=crop" alt="Ingredients">
+        <div class="photo-overlay"></div>
+      </div>
+      <p>2 tbsp instant coffee • 2 tbsp sugar • 2 tbsp hot water • 1 cup milk • Ice (optional)</p>
+      <p><small>Tools: bowl, whisk/mixer, spoon</small></p>
+    </div>
+
+    <div class="step">
+      <h2>Step 1 — Combine</h2>
+      <div class="photo-wrapper">
+        <img src="https://images.unsplash.com/photo-1608889170381-1c9ff6a93b90?q=80&w=700&auto=format&fit=crop" alt="Combine coffee">
+        <div class="photo-overlay"></div>
+      </div>
+      <p>Mix instant coffee, sugar, and hot water in a bowl until well combined.</p>
+    </div>
+
+    <div class="step">
+      <h2>Step 2 — Whip</h2>
+      <div class="photo-wrapper">
+        <img src="https://images.unsplash.com/photo-1608889170369-6f8d7c2a5c1f?q=80&w=700&auto=format&fit=crop" alt="Whipping coffee">
+        <div class="photo-overlay"></div>
+      </div>
+      <p>Whisk vigorously (or with a mixer) until thick, glossy, and soft peaks form.</p>
+    </div>
+
+    <div class="step">
+      <h2>Step 3 — Top & Enjoy</h2>
+      <div class="photo-wrapper">
+        <img src="https://images.unsplash.com/photo-1608889170372-1b4d7b2c6a2e?q=80&w=700&auto=format&fit=crop" alt="Final Dalgona">
+        <div class="photo-overlay"></div>
+      </div>
+      <p>Spoon the whipped coffee foam over milk (iced or hot). Stir before sipping—or admire the layers first!</p>
+    </div>
+
+    <footer>© Dalgona Coffee — Made with ☕ and a whisk</footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.photo-wrapper').forEach(wrapper => {
+      wrapper.addEventListener('click', ()=> wrapper.classList.add('tapped'));
+    });
+  </script>
+</body>
+</html>
